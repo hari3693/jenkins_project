@@ -1,2 +1,139 @@
 # jenkins_project
 creating the jenkins pipeline
+step 1 - create an instance
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/504fd468-2b30-4e96-9b74-9a6d8b050649" />
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/66646531-5cf5-4b8d-9f21-338c1ab634fd" />
+<img width="1917" height="1105" alt="image" src="https://github.com/user-attachments/assets/473f2ae3-88fc-4d0c-9ab7-8e2b6d3f3d78" />
+<img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/b511a23e-0b06-4587-9a80-bf6d516f91b9" />
+step - 2 connect the instance
+<img width="1940" height="1086" alt="image" src="https://github.com/user-attachments/assets/22a12032-c3c5-4fec-882a-d91062d595ef" />
+step -3 steps to install the jenkins
+<img width="1917" height="1061" alt="image" src="https://github.com/user-attachments/assets/6bb582e5-7e33-4d65-82e4-484aa4d9562d" />
+sudo wget -O /etc/yum.repos.d/jenkins.repo \
+    https://pkg.jenkins.io/rpm-stable/jenkins.repo
+sudo yum upgrade
+# Add required dependencies for the jenkins package
+sudo yum install fontconfig java-21-openjdk
+sudo yum install jenkins
+sudo systemctl daemon-reload
+> check the java version is installed or not using command yum list java* , it will list all the java versions available
+<img width="1931" height="1097" alt="image" src="https://github.com/user-attachments/assets/ef027416-901b-4b4d-9389-e5f164848206" />
+<img width="1932" height="1140" alt="image" src="https://github.com/user-attachments/assets/11fa9e6a-128f-4fc4-9463-30e900769e29" />
+> now run the command  yum install java-21-amazon-corretto-headless.x86_64  -y to install the java 21
+<img width="965" height="250" alt="image" src="https://github.com/user-attachments/assets/5ca8a124-9342-4360-b777-77150ec9bf7b" />
+<img width="1025" height="132" alt="image" src="https://github.com/user-attachments/assets/ab171f25-7842-4f14-9d06-d0161e81d36a" />
+> install the MAVEN
+open maven site > right click on tar file and copy the link address
+> <img width="1917" height="1107" alt="image" src="https://github.com/user-attachments/assets/538bb4a3-2fb5-441b-94e0-83deca60ab49" />
+> now cd into the opt directory - where we install the softwares - cd /opt - ls
+<img width="478" height="97" alt="image" src="https://github.com/user-attachments/assets/5fb659f4-d508-45fb-8d6d-5b5d7cd20841" />
+> install the maven using the command wget https://dlcdn.apache.org/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz
+> run the ls command to view the tar file
+<img width="1914" height="371" alt="image" src="https://github.com/user-attachments/assets/1c716ea1-0a9a-4b35-a331-6cd247343317" />
+> now untar the file using the command tar -xvzf apache-maven-3.10.3-bin.tar.gz
+<img width="875" height="117" alt="image" src="https://github.com/user-attachments/assets/1b4631ac-911d-47bb-ba38-e6cfbc8980a4" />
+now run the ls command to view the untar and tar files
+> now delete the tar file using the command rm apache-maven-3.10.3-bin.tar.g
+<img width="811" height="202" alt="image" src="https://github.com/user-attachments/assets/025ca057-c623-4a8d-abb9-a00421a5a0b4" />
+now run the ls command > you can view only the untar file now
+> now rename the folder using the command  mv apache-maven-3.10.3/ maven
+<img width="705" height="130" alt="image" src="https://github.com/user-attachments/assets/ef016a31-d1e6-4dde-9241-8f4a1a1bbb08" />
+> cd into the maven using the command cd maven/ than ls
+the maven is installed in the cd maven/
+<img width="587" height="122" alt="image" src="https://github.com/user-attachments/assets/e8fc8c82-026c-4319-b099-b5c73e8f796e" />
+maven is installed under the path /opt/maven
+> Install the Jenkins
+-clone the jenkins repository using the command
+sudo wget -O /etc/yum.repos.d/jenkins.repo \
+    https://pkg.jenkins.io/rpm-stable/jenkins.repo
+> now run the command to install the jenkins
+yum install jenkins -y
+<img width="640" height="126" alt="image" src="https://github.com/user-attachments/assets/6ee25af3-7d8b-441b-8c2b-6dff7126c3b9" />
+> now check the jenkins is running or not using the command
+go the root user by running the command cd .. two times than run the command systemctl status jenkins > systemctl start jenkins > systemctl status jenkins
+<img width="1917" height="1112" alt="image" src="https://github.com/user-attachments/assets/330722ae-6e87-4e1d-9f1c-5085852f1899" />
+> install the git
+yum install git -y
+<img width="664" height="232" alt="image" src="https://github.com/user-attachments/assets/be093814-866d-41f5-9ef0-f0facbb24625" />
+> Maven goals
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/de1d5526-34c0-46d5-952c-ab1c02bf3a9f" />
+validate - validate the project is correct and all necessary information is available
+compile - compile the source code of the project
+test - test the compiled source code using a suitable unit testing framework. These tests should not require the code be packaged or deployed
+package - take the compiled code and package it in its distributable format, such as a JAR.
+verify - run any checks on results of integration tests to ensure quality criteria are met
+install - install the package into the local repository, for use as a dependency in other projects locally
+deploy - done in the build environment, copies the final package to the remote repository for sharing with other developers and projects.
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/64135d7d-f371-455a-b89b-911c11f1a705" />
+> Fork the repo > Clone the repository - first maven project
+git clone https://github.com/CloudNinjaa/first-maven-project.git
+<img width="1917" height="1112" alt="image" src="https://github.com/user-attachments/assets/dac9fdfe-eb55-4b75-bfb3-64854582364a" />
+<img width="1212" height="701" alt="image" src="https://github.com/user-attachments/assets/024dd9a6-ed38-42cb-9d1a-f33bf106c9cf" />
+git repo is cloned now
+cd into the repo > run the ls command
+<img width="1031" height="772" alt="image" src="https://github.com/user-attachments/assets/18c52e40-55fc-42c7-b39f-02114c8d4596" />
+> install the maven using the command
+yum install maven -y than run the ls command - you can view the pom.xml and src files.
+<img width="894" height="225" alt="image" src="https://github.com/user-attachments/assets/1e1e4504-8e42-4399-af33-476cddf1905b" />
+now run the maven goal commands 1. mvn validate
+<img width="915" height="310" alt="image" src="https://github.com/user-attachments/assets/8ca13afa-0439-4d90-9e8a-82782496b2d5" />
+now run another maven goal - mvn compile - it will automatically build the source code - it will show the target file after building source code
+<img width="836" height="281" alt="image" src="https://github.com/user-attachments/assets/86fd7d3d-b38a-4a8c-9846-4cc782d6e06d" />
+<img width="555" height="112" alt="image" src="https://github.com/user-attachments/assets/ddc03f21-c640-45bb-a8c1-95521dcbce0b" />
+now cd into the target folder - you can see the generated source code
+cd target/ than run the ls command
+<img width="720" height="177" alt="image" src="https://github.com/user-attachments/assets/378d75da-69f7-4293-826c-7564670c50a5" />
+run the cd .. command to move to the folder first-maven-project - now run the maven goal command mvn test - if you want to run the test scripts(test cases) that you developed.
+<img width="825" height="327" alt="image" src="https://github.com/user-attachments/assets/203d1ff6-3d1f-4a05-9a74-f2841b9d3b2a" />
+now run the command mvn package
+`mvn package` compiles your project's source code, runs its unit tests, and bundles the compiled code and resources into a distributable format—typically a `.jar`, `.war`, or `.ear` file—as specified by the `<packaging>` tag in your `pom.xml`.
+
+The resulting file is saved in your project's `target/` directory.
+
+### What it does under the hood
+
+Maven's default build lifecycle is sequential, so running `mvn package` automatically executes all earlier phases in order:
+
+1. **`validate`** — Checks that the project structure and `pom.xml` are valid.
+2. **`compile`** — Compiles the source code into bytecode.
+3. **`test`** — Runs unit tests against the compiled code. If any test fails, the build stops and no package is created.
+4. **`package`** — Bundles the compiled code into the final archive (e.g., `my-app-1.0.jar`).
+
+### Common variations
+
+* **`mvn clean package`** — Deletes the `target/` directory first to ensure a fresh build without leftover files from previous builds.
+* **`mvn package -DskipTests`** — Packages the application without running the unit tests (useful for quick local builds).
+
+Unlike `mvn install`, `mvn package` only creates the file inside your project's `target/` folder—it does not copy the artifact to your local Maven repository (`~/.m2`) for other local projects to use as a dependency.
+<img width="730" height="193" alt="image" src="https://github.com/user-attachments/assets/bd41e2c5-f01d-4e7f-b12e-744af53d88d4" />
+now go to the root folder using cd .. > run the command rm -rf first-maven-project  to remove the project file
+<img width="1272" height="150" alt="image" src="https://github.com/user-attachments/assets/45ae6ba5-a25a-4423-b2ea-190c8ca00e1a" />
+now run the command to clone the repository that contains the latest code
+git clone https://github.com/CloudNinjaa/first-maven-project.git
+<img width="1122" height="285" alt="image" src="https://github.com/user-attachments/assets/4875cb6f-14b0-4ecc-a727-0b6090a8f630" />
+now run the ls > cd into the first-maven-project/ > now run the ls command - you see the pom.xml file and src file that we cloned
+<img width="1485" height="180" alt="image" src="https://github.com/user-attachments/assets/e4aa1a12-a0c2-41d8-8466-5c1b705e9cdc" />
+now run the maven goals with this latest code - mvn validate
+<img width="912" height="356" alt="image" src="https://github.com/user-attachments/assets/21929ecd-99b2-42be-8c38-08522c31cbd1" />
+now run the another goal  mvn compile  > it will create the target folder after compilation
+<img width="1086" height="481" alt="image" src="https://github.com/user-attachments/assets/4a37d285-e33b-4b23-abfe-7aa888995cc3" />
+now run the ls command to view the target folder
+ls
+<img width="537" height="92" alt="image" src="https://github.com/user-attachments/assets/998e0d25-b176-492f-8d9d-cac0563795e5" />
+now run the mvn package to package the source code 
+<img width="916" height="216" alt="image" src="https://github.com/user-attachments/assets/e9891160-504e-4533-97e8-03ded070ad43" />
+now run the ls command > cd into target/ > than run the ls command 
+you will see the generated-sources folder that has source code and first-demo-project.war file 
+jenkins will use this war file and deploy it into the server
+<img width="1917" height="615" alt="image" src="https://github.com/user-attachments/assets/85b7228d-f848-442f-8008-53997e260ccd" />
+first run the cd .. to move back to the first-maven-project folder > now run the maven clean command
+now run the command mvn clean > this will remove the target file
+<img width="1105" height="291" alt="image" src="https://github.com/user-attachments/assets/d43f0150-a188-485c-ba14-e4855e09d9fd" />
+now run the ls command to verify that target folder is removed or not
+ls
+<img width="583" height="112" alt="image" src="https://github.com/user-attachments/assets/0199ac05-6b80-40ba-806a-90f94c767101" />
+
+
+
+
+
