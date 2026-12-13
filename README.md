@@ -133,7 +133,34 @@ now run the ls command to verify that target folder is removed or not
 ls
 <img width="583" height="112" alt="image" src="https://github.com/user-attachments/assets/0199ac05-6b80-40ba-806a-90f94c767101" />
 
-
-
+>Tomcat - server
+<img width="1917" height="1100" alt="image" src="https://github.com/user-attachments/assets/08fa2876-e223-4264-8f29-cd56457af907" />
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/392a71d8-92fb-4e5b-a6d9-8eca614ac82d" />
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/0e58d195-b5c4-4127-bf04-f17a54195aa5" />
+<img width="1917" height="1081" alt="image" src="https://github.com/user-attachments/assets/a6cc98fa-21b4-4fcd-b512-76ae16cb7b2d" />
+connect the instance
+<img width="1917" height="1112" alt="image" src="https://github.com/user-attachments/assets/5488e5ea-5c55-488e-96c9-45c1949660eb" />
+> To install the tomcat - first install the java - yum install java -y
+<img width="1922" height="696" alt="image" src="https://github.com/user-attachments/assets/2aaa2d0d-8522-483a-8e0e-c9257515cb49" />
+<img width="1917" height="1080" alt="image" src="https://github.com/user-attachments/assets/33e368a8-ee45-4b0b-85d2-f6f2f385043a" />
+> cd into /opt than run the command wget https://downloads.apache.org/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.zip.sha512
+<img width="1367" height="354" alt="image" src="https://github.com/user-attachments/assets/a1958f0a-801c-4d32-b0ed-7f8997eada29" />
+unzip the file
+<img width="784" height="157" alt="image" src="https://github.com/user-attachments/assets/58d15363-dbcf-44ca-ab86-5f1512146cc1" />
+run the ls command
+<img width="641" height="117" alt="image" src="https://github.com/user-attachments/assets/efa97e1a-5202-4248-83bb-72f5ccfe24c7" />
+now remove the zip file using the remove command
+rm apache-tomcat-9.0.125.zip  than run the ls command
+<img width="739" height="195" alt="image" src="https://github.com/user-attachments/assets/f1fbdf71-8cd6-41de-8089-950457f7008c" />
+rename the file using the mv command
+mv apache-tomcat-9.0.125/ tomcat
+<img width="720" height="133" alt="image" src="https://github.com/user-attachments/assets/09876d8a-eaf1-4873-ad83-d53279e0ee65" />
+cd into the tomcat than run the pwd command
+<img width="1814" height="532" alt="image" src="https://github.com/user-attachments/assets/5f5b0b78-2d3b-4443-a58d-e830bb8819ad" />
+add the 8080 port to the tomcat server
+<img width="1917" height="831" alt="image" src="https://github.com/user-attachments/assets/063f5e1d-a213-447b-8b3f-637802efaaac" />
+copy the ip address and run in the browser with port 8080
+13.232.208.183:8080
+<img width="1916" height="666" alt="image" src="https://github.com/user-attachments/assets/9fa05a17-1414-411e-a85b-07dcef4d2b43" />
 
 
