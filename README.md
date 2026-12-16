@@ -162,5 +162,55 @@ add the 8080 port to the tomcat server
 copy the ip address and run in the browser with port 8080
 13.232.208.183:8080
 <img width="1916" height="666" alt="image" src="https://github.com/user-attachments/assets/9fa05a17-1414-411e-a85b-07dcef4d2b43" />
+Now try to login into the manager app by clicking on the Manager app button
+<img width="1936" height="675" alt="image" src="https://github.com/user-attachments/assets/732c1cb1-98f4-4b36-a398-0575b1431b5a" />
+it is showing the status code as 403
+By default the Manager is only accessible from a browser running on the same machine as Tomcat. If you wish to modify this restriction, you'll need to edit the Manager's context.xml file.
+now we need to modify the context.xml file
+>find the context.html file using below command
+find / -name context.xml
+<img width="1018" height="702" alt="image" src="https://github.com/user-attachments/assets/b736aef3-c0be-4d04-8a4f-8367c91123db" />
+we need to edit these files to remove the restrictions(avoid the status code 403)
+/opt/tomcat/webapps/host-manager/META-INF/context.xml
+/opt/tomcat/webapps/manager/META-INF/context.xml
+now vi into the /opt/tomcat/webapps/host-manager/META-INF/context.xml
+<img width="997" height="286" alt="image" src="https://github.com/user-attachments/assets/afc6131b-5563-4c29-b662-f43a61345ae2" />
+<img width="1916" height="1087" alt="image" src="https://github.com/user-attachments/assets/0e7effcc-b629-457b-bc1f-2d978e7a0a61" />
+By default it is restricted to access to the local host - we are commenting out these lines so that we have the internet access
+  <!--  <Valve className="org.apache.catalina.valves.RemoteCIDRValve"
+  allow="127.0.0.0/8,::1/128" /> -->
+now vi into the manager file /opt/tomcat/webapps/manager/META-INF/context.xml
+<img width="1032" height="160" alt="image" src="https://github.com/user-attachments/assets/ea55738b-824c-4d67-ab03-83b732c07954" />
+<img width="1917" height="1081" alt="image" src="https://github.com/user-attachments/assets/144488bd-0abc-4845-97fb-09b8173e4065" />
+here also we are bypassing the local server and giving the access to the internet
+ <!--  <Valve className="org.apache.catalina.valves.RemoteCIDRValve"
+  allow="127.0.0.0/8,::1/128" /> --> 
+<img width="960" height="152" alt="image" src="https://github.com/user-attachments/assets/58d40bea-a253-4316-893a-94f3c3a53d0d" />
+now refresh the server
+<img width="1907" height="730" alt="image" src="https://github.com/user-attachments/assets/4826bb0c-3622-4ff7-9b90-22a12e557c18" />
+<img width="1917" height="545" alt="image" src="https://github.com/user-attachments/assets/a8b33656-ad61-4934-8f3d-9611e9a58f64" />
+The error 403 is resolved - now we can able to access the manager application through the internet.
+we did not set the credentials right now.
+click on cancel button - you will get 401 unauthorised error
+<img width="1778" height="604" alt="image" src="https://github.com/user-attachments/assets/3b39db8a-5516-475c-9a3d-1649fd19eb48" />
+You are not authorized to view this page. If you have not changed any configuration files, please examine the file conf/tomcat-users.xml in your installation. That file must contain the credentials to let you use this webapp.
+now edit the conf/tomcat-users.xml file and add the below script
+<role rolename="manager-gui"/>
+<user username="tomcat" password="tomcat" roles="manager-gui"/>
+cd into the /opt/tomcat/ 
+ls
+cd /conf
+ls
+edit into the tomcat-users.xml
+<img width="1492" height="283" alt="image" src="https://github.com/user-attachments/assets/253e236d-770c-49ed-8c74-4ac2bf1c6e93" />
+vi tomcat-users.xml
+<img width="627" height="92" alt="image" src="https://github.com/user-attachments/assets/07753be1-af3c-4e0c-8b2c-d721b94179b9" />
+<img width="1938" height="1085" alt="image" src="https://github.com/user-attachments/assets/62e1865f-18c0-493e-a30b-2ab7f773e5c9" />
+now access the manager app with username tomcat and password tomcat
+<img width="1547" height="432" alt="image" src="https://github.com/user-attachments/assets/d4c6afa8-78d2-4377-8e8c-8e12d68961cd" />
+<img width="1917" height="1090" alt="image" src="https://github.com/user-attachments/assets/56cc990e-b6d2-40ac-abd4-af2366665c39" />
+now let us create the another user with the name admin and password as admin
+<img width="1933" height="1072" alt="image" src="https://github.com/user-attachments/assets/33b41384-9594-44c6-9f0c-f15367cbb6e7" />
+<img width="1917" height="1101" alt="image" src="https://github.com/user-attachments/assets/a0d76397-1909-4fe8-adf5-3f8c03be4380" />
 
 
