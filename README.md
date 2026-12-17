@@ -220,4 +220,113 @@ jenkins
 <img width="1917" height="1066" alt="image" src="https://github.com/user-attachments/assets/3b9a1b45-311b-4aa2-93fe-9a8d28b25534" />
 <img width="1917" height="1105" alt="image" src="https://github.com/user-attachments/assets/b460236c-51bc-41a8-aac0-db049f30612a" />
 
+Jenkins login > create a pipeline
+<img width="1910" height="668" alt="image" src="https://github.com/user-attachments/assets/074dcafb-593a-4624-8de1-54d28cae9b30" />
+copy this below github repo url
+<img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/1f8c96b7-1fd6-49ae-b4e4-2f9f8c1ffea9" />
+and paste it in the jenkins git add section in the config settings
+<img width="1917" height="1098" alt="image" src="https://github.com/user-attachments/assets/20402080-46e8-4fb5-a023-df5eb6b07c92" />
+now install the Deploy to container plugin  
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/6e74f15f-e0dd-4cef-b44a-889629801e1e" />
+click on save button
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/e70b7e1e-a295-4fcf-9426-3b587eeb8e89" />
+<img width="1917" height="715" alt="image" src="https://github.com/user-attachments/assets/249bc18b-7786-4fc8-ae53-3cae90c158b3" />
+now refresh the page
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/e58674b8-7a14-42e3-a699-75ab732d11fc" />
+in the config > build steps > click on invoke top level maven targets
+before the above step > add maven tool to jenkins > in jenkins go to settings - tools - add maven home and maven path - click on save button
+<img width="1917" height="1080" alt="image" src="https://github.com/user-attachments/assets/06802d60-e588-46ea-a349-38b8abee66a0" />
+now click on the item webapp > config > build steps - give maven version as M2-HOME and Goals as clean install
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/2793ed7c-12df-4af2-b84f-89992dace592" />
+now scrool down and click on post build actions > click on dropdown and select "Deploy war/ear file to a container"
+<img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/e4ff3bfa-1dd7-434e-acfa-c16bb1da35b2" />
+<img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/f35d8055-bbfc-4627-a760-ded3e2bad61f" />
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/10e5ffb9-d74e-443b-83e2-2b13803c632a" />
+now user is created 
+click on the credentials > you will see the user that you created > select the user
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/8443091b-5a00-41a1-b1cc-bee4161ba0a4" />
+now give the tomcat url > that is the instance ip address along with port 8080 > click on save button
+<img width="1917" height="1089" alt="image" src="https://github.com/user-attachments/assets/ac17dfae-ed61-4b15-9375-ed3d441d9b22" />
+now the configuration of the pipeline is completed 
+click on build now.
+<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/98100566-fdec-454a-97bd-fb9667fc7ed6" />
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/84a4bb68-ea36-4b2c-bac5-bf2f4125a858" />
+<img width="1917" height="1096" alt="image" src="https://github.com/user-attachments/assets/68b9acea-574e-4fb8-8864-e63e0fb9fe26" />
+Build is sucess
+now go back to the tomcat server and click on manager app 
+<img width="1930" height="857" alt="image" src="https://github.com/user-attachments/assets/cf55d8f2-e197-404f-965c-447323d74b3f" />
+now the web app can be opened - http://13.201.104.12:8080/webapp/
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/8a155583-fd67-4c0d-be5f-39a1912900c0" />
+we deployed the web app sucessfully on the tomcat server
+
+Dt 11-12-26
+Creating the Automation Pipeline
+<img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/fd302760-1417-437d-bd40-8ef602512920" />
+<img width="1917" height="794" alt="image" src="https://github.com/user-attachments/assets/acaf5797-7889-4ad9-9b45-2cd13688909d" />
+we fork the login app present in cloud ninjaa repository
+<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/2eabf214-8da0-46a0-a86f-37a8d6bf11d9" />
+copy the pom.xml file > paste in the chatgpt > give this prompt "Fix the below pom.xml file, it has all the outdated libraries , remove all of them and add the latest dependencies "
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/5c743a93-2354-48b6-a6cd-1f113ee40d1e" />
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/a7e1b822-3802-4f6f-8842-368d83483ad3" />
+<img width="1917" height="1090" alt="image" src="https://github.com/user-attachments/assets/3fef34d6-6e13-49d8-af0e-94067f29145a" />
+copy this updated pom.xml file > and paste it in the forked login app
+<img width="1917" height="1107" alt="image" src="https://github.com/user-attachments/assets/40c35df8-cae5-40e6-90f1-d62fd66a6322" />
+click on commit changes button.
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/1c797e3f-63e7-4a1c-9344-e88b966746a5" />
+after forking the login app > copy the repo url and paste it in the jenkins item(git repo text box) and also give the repo as main
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/661906bf-571b-44c0-999a-710fa8ff4a67" />
+<img width="1917" height="1086" alt="image" src="https://github.com/user-attachments/assets/c15bc43b-726b-4189-a971-95625e5bc368" />
+in Triggers > build periodically will trigger the build at a particular time that you set.
+<img width="1917" height="1107" alt="image" src="https://github.com/user-attachments/assets/cf131135-489f-43d8-a451-2bf525a078d1" />
+Next Poll SCM - will run the job only when there is any latest commit or latest push on the remote repository
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/862f57a2-c100-4acf-8ac0-0c6bff5e62e3" />
+let us go with build periodically in the triggers > give schedule as * * * * * it means the job will execute every minute.
+<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/3455c4df-7fbf-4a7e-8d29-2a0cf0f3a1d2" />
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/d167036b-496f-42f0-a5ed-b318bd3beaea" />
+<img width="1917" height="1076" alt="image" src="https://github.com/user-attachments/assets/c3c9cbd8-762e-4e29-9b8b-648eecb7d073" />
+<img width="1917" height="1107" alt="image" src="https://github.com/user-attachments/assets/42c72244-e0fe-4f8c-837c-d5c4bff430d6" />
+post build actions 
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/d38aa06c-2d9a-498f-943e-1391ec6f31ed" />
+<img width="1917" height="1096" alt="image" src="https://github.com/user-attachments/assets/15d16204-cf38-4a99-b2dd-59e02700ba85" />
+click on apply than click save button
+<img width="1917" height="752" alt="image" src="https://github.com/user-attachments/assets/f0693ee3-33df-4eed-bd55-6ea906421817" />
+<img width="1917" height="1100" alt="image" src="https://github.com/user-attachments/assets/8a8b2697-a239-4050-b0e3-e05b48dced81" />
+we can see that the job is continuosly triggering for every minute.
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/f41bee84-7454-4445-80c3-29678b742911" />
+the build is failed > error non parseable pom
+<img width="1917" height="1095" alt="image" src="https://github.com/user-attachments/assets/7092f85a-b040-455f-8317-23138ab6ee08" />
+remove the space and commit the file again
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/a1ff0490-a0dc-454d-8ca9-3140e9fb23f6" />
+check the build now
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/23447c96-e535-41ca-9231-de95be93135e" />
+The build is sucess
+<img width="1917" height="363" alt="image" src="https://github.com/user-attachments/assets/28f27f9a-6548-4b77-9632-fed74889f3ca" />
+we can able to view the app deployed in the tomcat.
+To stop the build running periodically 
+go to config > triggers > uncheck the Build Periodically option > click save
+<img width="1917" height="1107" alt="image" src="https://github.com/user-attachments/assets/2d185722-3237-4f11-a504-45d29db4378f" />
+
+Now we will configure the github so that when the developer commit or push the code build will trigger
+<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/0b44fef4-6273-4c06-8ac6-a08967611c96" />
+github hook trigger option not showing to me.
+The GitHub hook trigger for GITScm polling option is provided by the GitHub plugin, which is separate from the Git plugin you installed earlier.   
+How to Add It 
+Click the gear icon (Manage Jenkins) in the top-right corner.
+Go to Plugins → Available plugins.Search for GitHub (select the plugin named GitHub—GitHub Integration).Check the box next to it and click Install.
+Check Restart Jenkins when installation is complete and no jobs are running.Once Jenkins restarts, go back to webapp_2 → Configure → Triggers, and GitHub hook trigger for GITScm polling will appear in the list. 
+<img width="1917" height="1102" alt="image" src="https://github.com/user-attachments/assets/350a3dd5-f6a7-4084-a613-8436bf7976e5" />
+click on install button
+<img width="1917" height="1081" alt="image" src="https://github.com/user-attachments/assets/772dfb4f-2afd-4f70-b363-9815ce0837ca" />
+check the box to restart the jenkins
+Now go back to config > triggers > now GitHub hook trigger option appears > check the option > click apply > click save
+<img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/30bd6174-615b-4edd-be1f-7afb69fc6a10" />
+<img width="1917" height="577" alt="image" src="https://github.com/user-attachments/assets/50bae29c-4480-471d-aa5a-90a243d08e3c" />
+now we need to go to our github repo and do some configuration settins
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/2072ef72-5aec-4018-8bb1-c7ef9c19d07b" />
+click on Add Webhook button
+<img width="1917" height="620" alt="image" src="https://github.com/user-attachments/assets/866fcc47-68a2-4947-870c-1a3ab06db988" />
+click on verify email
+<img width="1917" height="703" alt="image" src="https://github.com/user-attachments/assets/9776440f-0db5-422f-b8dc-ce68bfaab03f" />
+enter otp > click verify button
+
 
