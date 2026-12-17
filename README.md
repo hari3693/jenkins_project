@@ -213,4 +213,11 @@ now let us create the another user with the name admin and password as admin
 <img width="1933" height="1072" alt="image" src="https://github.com/user-attachments/assets/33b41384-9594-44c6-9f0c-f15367cbb6e7" />
 <img width="1917" height="1101" alt="image" src="https://github.com/user-attachments/assets/a0d76397-1909-4fe8-adf5-3f8c03be4380" />
 
+start the jenkins project and tomcat also
+tomcat
+<img width="1928" height="1085" alt="image" src="https://github.com/user-attachments/assets/34b0527f-4e06-4aeb-aae9-c2c491c35428" />
+jenkins
+<img width="1917" height="1066" alt="image" src="https://github.com/user-attachments/assets/3b9a1b45-311b-4aa2-93fe-9a8d28b25534" />
+<img width="1917" height="1105" alt="image" src="https://github.com/user-attachments/assets/b460236c-51bc-41a8-aac0-db049f30612a" />
+
 
