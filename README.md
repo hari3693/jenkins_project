@@ -338,5 +338,38 @@ click on verify email
 enter otp > click on verify
 <img width="1917" height="1101" alt="image" src="https://github.com/user-attachments/assets/72de8baa-450a-4d41-95ee-cc59834f45b4" />
 The WebHook is sucessfully created.
+<img width="1917" height="1108" alt="image" src="https://github.com/user-attachments/assets/c73f04d6-0cb6-4245-aa7d-04413f9d97f3" />
+select the GitHub hook trigger check box and click on save button
+<img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/94c481e2-245e-4371-a5c1-3a66baf3b480" />
+copy this repo url > create a folder name webapp_2 on desktop - open it will git bash > now git clone https://github.com/hari3693/login-app.git
+<img width="687" height="270" alt="image" src="https://github.com/user-attachments/assets/e1447863-4448-4930-8eaf-ee7852e345fd" />
+the repo is cloned to the local repo in our system
+<img width="1917" height="1146" alt="image" src="https://github.com/user-attachments/assets/e73c8b6d-1f3b-4ede-bfae-2468152320f9" />
+edit this index.html file in the notepad and save.
+<img width="1442" height="821" alt="image" src="https://github.com/user-attachments/assets/085409a0-badc-4928-9e9e-2a5e1948505b" />
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/62e9fce7-460b-450a-8eac-cffad3a52504" />
+now copy this code and ask chatgpt ot modify it > than paste the code and save it.
+<img width="712" height="362" alt="image" src="https://github.com/user-attachments/assets/09edadff-933f-43ec-93ca-e842b26e99c8" />
+now we run the git status > we found that index file is modified that is not committed.
+<img width="1917" height="1081" alt="image" src="https://github.com/user-attachments/assets/35f16050-a622-4a31-aba2-661c996bbb21" />
+before push > this is the web page 
+now let us push the code from git to github using git push command
+<img width="1197" height="1012" alt="image" src="https://github.com/user-attachments/assets/34491083-19c3-456f-87ad-a97cd5cb3938" />
+we push the code sucessfully.
+now open jenkins and check the build ia triggered or not
+<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/ebd366dc-3bad-4ea8-93b3-310711776b66" />
+build is deployed sucessfully
+now check tomcat server > you will get new web page deployed
+<img width="1943" height="1126" alt="image" src="https://github.com/user-attachments/assets/6c759e43-c108-4604-9497-6c00baa98a00" />
+app deployed into the tomcat server sucessfully.
+now let us modify the index file with a Btech college website code 
+<img width="1982" height="1142" alt="image" src="https://github.com/user-attachments/assets/91e93e38-f0ef-4ea6-80da-ec7ea7b3d478" />
+<img width="1259" height="1151" alt="image" src="https://github.com/user-attachments/assets/eae3fde9-8ee1-48c4-ac30-1f395217e6b3" />
+<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/59378bf6-f4aa-48c1-b202-7c878ca5fdc3" />
+we push the latest code to github > check the jenkins pi[peline is triggered or not > check the tomcat server - showing the latest code or not (new college website should show).
+<img width="1917" height="1120" alt="image" src="https://github.com/user-attachments/assets/d551182e-70e4-441f-946c-0142dbc09d3f" />
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/326b1607-3c6a-4167-9e2d-c763bd79db63" />
+we developed the code sucessfully.
+
 
 
