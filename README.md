@@ -328,5 +328,15 @@ click on Add Webhook button
 click on verify email
 <img width="1917" height="703" alt="image" src="https://github.com/user-attachments/assets/9776440f-0db5-422f-b8dc-ce68bfaab03f" />
 enter otp > click verify button
-gjj
+<img width="1917" height="672" alt="image" src="https://github.com/user-attachments/assets/23abad57-7048-410c-8906-6158492da802" />
+add this jenkins url with port number in the Port url field of in the github and content type as application json
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/fe4bd0f8-e1d1-4b95-8a49-b7e4893319fc" />
+now click on Add Webhook button.
+<img width="1917" height="622" alt="image" src="https://github.com/user-attachments/assets/56397227-a7ac-4c6f-ad50-e56ba0b95d26" />
+click on verify email
+<img width="1917" height="695" alt="image" src="https://github.com/user-attachments/assets/10c0ec64-e2e3-4e9b-8186-83a522610f8e" />
+enter otp > click on verify
+<img width="1917" height="1101" alt="image" src="https://github.com/user-attachments/assets/72de8baa-450a-4d41-95ee-cc59834f45b4" />
+The WebHook is sucessfully created.
+
 
